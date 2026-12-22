@@ -1,44 +1,44 @@
-<h1 align="center">Hi 👋, I'm K Yashawanth</h1>
-<h3 align="center">🚀 Aspiring Developer | 💻 Full Stack Developer | 🐍 Python Developer | 🤖 AI & ML Enthusiast</h3>
 
----
+
+# Hi 👋, I'm K Yashawanth
+
+### 🚀 Computer Science Graduate | 🐍 Python Developer | 💻 Full Stack Developer | 🤖 AI & ML Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Python+Developer;Full+Stack+Developer;AI+%26+ML+Learner;Placement+Focused+Engineer" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Python+Developer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Open+to+Opportunities" />
 </p>
 
----
-
-<img align="right" alt="coding" width="330" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif">
+<img align="right" alt="coding" width="300" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif">
 
 ## 👨‍💻 About Me
 
-- 🎓 Final Year Computer Science Engineering Student  
-- 🎯 Preparing for **IT company placements**  
-- 💡 Interested in **Python Development, AI & ML, Full Stack Development**  
-- 🔥 Currently learning **DSA, Machine Learning & Web Development**  
-- 🚀 Focused on building strong coding & problem-solving skills  
-
----
+- 🎓 Computer Science Engineering Graduate from JNNCE, Shivamogga.
+- 🐍 Interested in Python Development and Backend Development.
+- 💻 Skilled in Python, SQL, HTML, CSS and JavaScript.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Building projects and improving my problem-solving skills.
+- 🎯 Actively looking for entry-level opportunities in the IT industry.
 
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,sql" />
+  <img src="https://skillicons.dev/icons?i=python,sql" />
+</p>
+
+### 🌐 Frontend Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
 ### ⚙️ Backend Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=django,nodejs" />
+  <img src="https://skillicons.dev/icons?i=django" />
 </p>
 
 ### 🗄️ Databases
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
-<p>
-  DBMS, SQL
 </p>
 
 ### 🧰 Tools
@@ -48,19 +48,19 @@
 
 ---
 
+## 🚀 Projects
+
+- **Vehicle Routing and Scheduling System** – Developed a Python-based solution to optimize vehicle routes and delivery schedules.
+- **AI-Powered Hacker Tracking and Deception Framework** – Worked on a cybersecurity project to monitor suspicious SSH activity and record attacker interactions.
+- **Number Guessing Game** – Built an interactive Python game using random numbers, recursion, lambda functions and exception handling.
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Yashawanth360&show_icons=true&theme=tokyonight" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashawanth360&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://camo.githubusercontent.com/154e74646ac17b0286e754c538b39be2dfc5f5bf06dcd97aac1e143c64b5f8dc/68747470733a2f2f70726f66696c652d726561646d652d67656e657261746f722e636f6d2f6173736574732f736e616b652e737667" />
 </p>
 
 ---
@@ -81,24 +81,25 @@
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Currently Focusing On
 
-- 📌 Data Structures & Algorithms  
-- 📌 Python Development  
-- 📌 Machine Learning & AI  
-- 📌 Full Stack Development  
+- 📌 Python Development
+- 📌 Data Structures and Algorithms
+- 📌 SQL and Database Management
+- 📌 Django and Full Stack Development
+- 📌 Interview Preparation and Problem Solving
 
 ---
 
 ## 📫 Connect With Me
 
 <p align="center">
-<a href="https://linkedin.com/in/your-linkedin" target="blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-<a href="mailto:your-email@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="40" />
-</a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
+  </a>
+  <a href="mailto:YOUR-EMAIL@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" />
+  </a>
 </p>
 
 ---
@@ -106,18 +107,17 @@
 ## 💡 Quote
 
 <p align="center">
-  <b>"Consistency beats talent when talent doesn’t work hard."</b>
+  <b>"Consistency beats talent when talent doesn't work hard."</b>
 </p>
-
----
 
 ## ⚡ Fun Fact
 
-- 🚀 I enjoy building projects and solving coding problems  
-- 🤖 Exploring AI & ML concepts  
+- 🚀 I enjoy building projects and solving coding challenges.
+- 💡 I believe in continuous learning and improving every day.
 
 ---
 
 <p align="center">
-  ⭐️ From <a href="https://github.com/Yashawanth360">K Yashawanth</a>
+  ⭐ From <a href="https://github.com/Yashawanth360">K Yashawanth</a>
 </p>
+
